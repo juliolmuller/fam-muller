@@ -17,6 +17,7 @@ import {
 import { eventTypeMeta, getMember } from '@/data/mockData';
 import type { EventType } from '@/data/mockData';
 import { useFamilyStore } from '@/hooks/useFamilyStore';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/linha-do-tempo/')({
   head: () => ({
@@ -28,9 +29,9 @@ export const Route = createFileRoute('/linha-do-tempo/')({
       },
       { property: 'og:title', content: 'Linha do Tempo — Família Müller' },
       { property: 'og:description', content: 'A história visual da Família Müller em ordem cronológica.' },
-      { property: 'og:url', content: 'https://fam-muller.lovable.app/linha-do-tempo' },
+      { property: 'og:url', content: `${SITE_URL}/linha-do-tempo` },
     ],
-    links: [{ rel: 'canonical', href: 'https://fam-muller.lovable.app/linha-do-tempo' }],
+    links: [{ rel: 'canonical', href: `${SITE_URL}/linha-do-tempo` }],
   }),
   component: TimelinePage,
 });

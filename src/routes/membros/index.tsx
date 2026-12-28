@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { members } from '@/data/mockData';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/membros/')({
   head: () => ({
@@ -22,9 +23,9 @@ export const Route = createFileRoute('/membros/')({
       { name: 'description', content: 'Conheça os membros das quatro gerações da Família Müller — biografias, fotos e linhagem.' },
       { property: 'og:title', content: 'Membros — Família Müller' },
       { property: 'og:description', content: 'Quatro gerações de história, perfis e fotos da Família Müller.' },
-      { property: 'og:url', content: 'https://fam-muller.lovable.app/membros' },
+      { property: 'og:url', content: `${SITE_URL}/membros` },
     ],
-    links: [{ rel: 'canonical', href: 'https://fam-muller.lovable.app/membros' }],
+    links: [{ rel: 'canonical', href: `${SITE_URL}/membros` }],
   }),
   component: MembersPage,
 });

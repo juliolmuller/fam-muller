@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { events, eventTypeMeta, getMember, members, posts } from '@/data/mockData';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/membros/$id')({
   loader: ({ params }) => {
@@ -17,7 +18,7 @@ export const Route = createFileRoute('/membros/$id')({
   head: ({ params, loaderData }) => {
     if (!loaderData) return { meta: [] };
     const m = loaderData.member;
-    const url = `https://fam-muller.lovable.app/membros/${params.id}`;
+    const url = `${SITE_URL}/membros/${params.id}`;
     return {
       meta: [
         { title: `${m.fullName} — Família Müller` },

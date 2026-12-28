@@ -2,8 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
 import { members } from "@/data/mockData";
+import { SITE_URL } from "@/lib/site";
 
-const BASE_URL = "https://fam-muller.lovable.app";
+const BASE_URL = SITE_URL;
 
 interface SitemapEntry {
   path: string;

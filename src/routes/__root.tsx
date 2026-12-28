@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { Toaster } from 'sonner';
 
 import { SiteShell } from '@/components/layout/SiteShell';
+import { SITE_URL } from '@/lib/site';
 
 import appCss from '../styles.css?url';
 
@@ -44,8 +45,8 @@ export const Route = createRootRoute({
         children: JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebSite', name: 'Família Müller', url: 'https://fam-muller.lovable.app' },
-            { '@type': 'Organization', name: 'Família Müller', url: 'https://fam-muller.lovable.app' },
+            { '@type': 'WebSite', name: 'Família Müller', url: SITE_URL },
+            { '@type': 'Organization', name: 'Família Müller', url: SITE_URL },
           ],
         }),
       },
