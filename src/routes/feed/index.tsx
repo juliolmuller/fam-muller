@@ -11,6 +11,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { eventTypeMeta, getMember, members } from '@/data/mockData';
 import type { Post, ReactionType } from '@/data/mockData';
 import { useFamilyStore } from '@/hooks/useFamilyStore';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/feed/')({
   head: () => ({
@@ -19,9 +20,9 @@ export const Route = createFileRoute('/feed/')({
       { name: 'description', content: 'Compartilhamentos, fotos e mensagens da Família Müller — o dia a dia em postagens.' },
       { property: 'og:title', content: 'Feed — Família Müller' },
       { property: 'og:description', content: 'O dia a dia da Família Müller em compartilhamentos e fotos.' },
-      { property: 'og:url', content: 'https://fam-muller.lovable.app/feed' },
+      { property: 'og:url', content: `${SITE_URL}/feed` },
     ],
-    links: [{ rel: 'canonical', href: 'https://fam-muller.lovable.app/feed' }],
+    links: [{ rel: 'canonical', href: `${SITE_URL}/feed` }],
   }),
   component: FeedPage,
 });

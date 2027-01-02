@@ -21,6 +21,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
 import { members } from '@/data/mockData';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/arvore-genealogica/')({
   head: () => ({
@@ -32,9 +33,9 @@ export const Route = createFileRoute('/arvore-genealogica/')({
       },
       { property: 'og:title', content: 'Árvore Genealógica — Família Müller' },
       { property: 'og:description', content: 'Quatro gerações conectadas em uma árvore interativa.' },
-      { property: 'og:url', content: 'https://fam-muller.lovable.app/arvore-genealogica' },
+      { property: 'og:url', content: `${SITE_URL}/arvore-genealogica` },
     ],
-    links: [{ rel: 'canonical', href: 'https://fam-muller.lovable.app/arvore-genealogica' }],
+    links: [{ rel: 'canonical', href: `${SITE_URL}/arvore-genealogica` }],
   }),
   component: TreePageWrapper,
 });

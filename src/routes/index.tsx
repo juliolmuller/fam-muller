@@ -8,6 +8,7 @@ import heroImg from '@/assets/hero-watermill.jpg';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { events, eventTypeMeta, galleryImages, getMember, members, posts } from '@/data/mockData';
+import { SITE_URL } from '@/lib/site';
 
 export const Route = createFileRoute('/')({
   head: () => ({
@@ -23,7 +24,7 @@ export const Route = createFileRoute('/')({
         property: 'og:description',
         content: 'Quatro gerações de história, memórias e árvore genealógica da Família Müller.',
       },
-      { property: 'og:url', content: 'https://fam-muller.lovable.app/' },
+      { property: 'og:url', content: `${SITE_URL}/` },
       { name: 'twitter:title', content: 'Família Müller — História e Genealogia' },
       {
         name: 'twitter:description',
@@ -31,7 +32,7 @@ export const Route = createFileRoute('/')({
       },
     ],
     links: [
-      { rel: 'canonical', href: 'https://fam-muller.lovable.app/' },
+      { rel: 'canonical', href: `${SITE_URL}/` },
       { rel: 'preload', as: 'image', href: heroImg, fetchpriority: 'high' },
     ],
   }),
